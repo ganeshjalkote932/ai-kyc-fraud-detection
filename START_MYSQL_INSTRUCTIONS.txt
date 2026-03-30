@@ -1,0 +1,48 @@
+========================================
+HOW TO START MYSQL
+========================================
+
+MySQL needs administrator privileges to start.
+
+METHOD 1: Using the Batch File (EASIEST)
+-----------------------------------------
+1. Find the file: START_MYSQL.bat
+2. RIGHT-CLICK on it
+3. Select "Run as administrator"
+4. Click "Yes" when Windows asks for permission
+
+METHOD 2: Using Command Prompt
+-----------------------------------------
+1. Press Windows key
+2. Type "cmd"
+3. RIGHT-CLICK on "Command Prompt"
+4. Select "Run as administrator"
+5. Type: net start MySQL80
+6. Press Enter
+
+METHOD 3: Using Services
+-----------------------------------------
+1. Press Windows + R
+2. Type: services.msc
+3. Press Enter
+4. Find "MySQL80" in the list
+5. Right-click it and select "Start"
+
+========================================
+AFTER MYSQL STARTS
+========================================
+
+The backend will automatically connect and create the database tables.
+
+Then open your browser to: http://localhost:5173
+
+You can register, login, and start testing the KYC fraud detection!
+
+========================================
+CURRENT STATUS
+========================================
+✅ Frontend: Running on http://localhost:5173
+✅ ML Service: Running on http://localhost:5001
+⏳ Backend: Waiting for MySQL
+❌ MySQL: Needs to be started (requires admin)
+========================================
