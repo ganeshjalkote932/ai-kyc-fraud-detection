@@ -24,7 +24,8 @@ A complete web application for AI-based KYC fraud detection using trained models
 ├── frontend/             # React application
 ├── ml-service/           # Python ML service
 └── trained-models/
-    └── trained models/   # Pre-trained AI models
+    ├── trained models/   # Pre-trained AI models
+    └── notebooks/        # Jupyter notebooks for model training
 ```
 
 ## Setup Instructions
