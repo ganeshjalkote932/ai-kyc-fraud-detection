@@ -12,15 +12,15 @@ app = Flask(__name__)
 CORS(app)
 
 # Load TFLite model for classification
-interpreter = tf.lite.Interpreter(model_path='../Infosys_AI_KYC_Compliance/trained models/kyc_classifier.tflite')
+interpreter = tf.lite.Interpreter(model_path='../trained-models/trained models/kyc_classifier.tflite')
 interpreter.allocate_tensors()
 input_details = interpreter.get_input_details()
 output_details = interpreter.get_output_details()
 
 # Load HOG features
-aadhaar_hog = np.load('../Infosys_AI_KYC_Compliance/trained models/aadhaar_master_hog.npy')
-pan_hog = np.load('../Infosys_AI_KYC_Compliance/trained models/pan_master_hog.npy')
-passport_hog = np.load('../Infosys_AI_KYC_Compliance/trained models/passport_master_hog.npy')
+aadhaar_hog = np.load('../trained-models/trained models/aadhaar_master_hog.npy')
+pan_hog = np.load('../trained-models/trained models/pan_master_hog.npy')
+passport_hog = np.load('../trained-models/trained models/passport_master_hog.npy')
 
 # GNN Model Architecture (matching the trained models)
 class GNNConv(nn.Module):
@@ -46,15 +46,15 @@ class GNNModel(nn.Module):
 # Load GNN models
 try:
     aadhaar_gnn = GNNModel()
-    aadhaar_gnn.load_state_dict(torch.load('../Infosys_AI_KYC_Compliance/trained models/aadhaar_gnn_model.pth', map_location='cpu'))
+    aadhaar_gnn.load_state_dict(torch.load('../trained-models/trained models/aadhaar_gnn_model.pth', map_location='cpu'))
     aadhaar_gnn.eval()
 
     pan_gnn = GNNModel()
-    pan_gnn.load_state_dict(torch.load('../Infosys_AI_KYC_Compliance/trained models/pan_gnn_model.pth', map_location='cpu'))
+    pan_gnn.load_state_dict(torch.load('../trained-models/trained models/pan_gnn_model.pth', map_location='cpu'))
     pan_gnn.eval()
 
     passport_gnn = GNNModel()
-    passport_gnn.load_state_dict(torch.load('../Infosys_AI_KYC_Compliance/trained models/passport_gnn_model.pth', map_location='cpu'))
+    passport_gnn.load_state_dict(torch.load('../trained-models/trained models/passport_gnn_model.pth', map_location='cpu'))
     passport_gnn.eval()
     print("✓ GNN models loaded successfully")
 except Exception as e:

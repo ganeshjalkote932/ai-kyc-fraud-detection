@@ -23,7 +23,7 @@ A complete web application for AI-based KYC fraud detection using trained models
 ├── backend/              # Node.js API server
 ├── frontend/             # React application
 ├── ml-service/           # Python ML service
-└── Infosys_AI_KYC_Compliance/
+└── trained-models/
     └── trained models/   # Pre-trained AI models
 ```
 
@@ -94,7 +94,7 @@ The frontend will run on http://localhost:5173
 
 ## Models Used
 
-All models are located in `Infosys_AI_KYC_Compliance/trained models/`:
+All models are located in `trained-models/trained models/`:
 
 - **kyc_classifier.tflite**: Document classification model
 - **aadhaar_gnn_model.pth**: GNN fraud detection for Aadhaar
