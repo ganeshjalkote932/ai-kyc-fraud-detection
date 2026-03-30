@@ -136,6 +136,9 @@ All models are located in `Infosys_AI_KYC_Compliance/trained models/`:
 
 ## License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+This project is dual-licensed:
 
-Copyright (c) 2026 VidZai
+- **MIT License** - See [LICENSE](LICENSE) file for open-source usage
+- **VidZai License** - See [LICENSE-VIDZAI](LICENSE-VIDZAI) file for commercial terms
+
+Copyright (c) 2026 VidZai. All rights reserved.
